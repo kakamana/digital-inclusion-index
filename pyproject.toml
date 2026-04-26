@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digital-inclusion"
+version = "0.1.0"
+description = "Global South Digital-Inclusion Index — composite (PCA + min-max) + DiD policy-impact"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn>=1.4",
+  "statsmodels",
+  "scipy",
+  "matplotlib",
+  "seaborn",
+  "joblib",
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+  "ruff",
+  "jupyterlab",
+  "nbformat",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

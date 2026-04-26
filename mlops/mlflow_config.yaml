@@ -1,0 +1,6 @@
+tracking_uri: ./mlruns
+experiment_name: digital-inclusion-index
+artifact_location: ./mlruns/artifacts
+default_tags:
+  project: digital-inclusion-index
+  owner: kakamana
